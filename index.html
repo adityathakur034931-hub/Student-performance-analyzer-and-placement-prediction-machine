@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Analyzer</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <h2>🎓 Student Performance Analyzer</h2>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>Student Performance Prediction</h1>
+
+        <form action="/predict" method="POST">
+
+            <label>Attendance Rate (%)</label>
+            <input type="number" name="attendance_rate" required>
+
+            <label>Study Hours Per Week</label>
+            <input type="number" name="study_hours_per_week" required>
+
+            <label>Previous Score</label>
+            <input type="number" name="previous_score" required>
+
+            <button type="submit">
+                Predict Performance
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

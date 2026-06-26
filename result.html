@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <h2>Prediction Result</h2>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>Performance Prediction</h1>
+    
+        <h2>{{ prediction }}</h2>
+        
+    
+        <hr>
+    
+        <h3>Placement Recommendation</h3>
+        <p>{{ placement }}</p>
+    
+        <h3>Placement Chance</h3>
+        <p>{{ chance }}</p>
+    <div class="progress-container">
+        <div class="progress-bar" id="progressbar" style="width:0%">          
+            {{ progress }}%
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("progressbar").style.width ="{{ progress }}%";
+    </script>
+
+        <h3>Personalized Recommendation</h3>
+        <p>{{ recommendation }}</p>
+    
+        <br>
+    
+        <a href="/">
+            <button>Predict Again</button>
+        </a>
+    
+    </div>
+
+</body>
+</html>
